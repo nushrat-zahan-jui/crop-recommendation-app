@@ -1,0 +1,9 @@
+{
+  "Model": "Extra Trees",
+  "Test Accuracy (%)": 99.09,
+  "Precision": 0.9915,
+  "Recall": 0.9909,
+  "F1": 0.9909,
+  "ROC-AUC": 1.0,
+  "Top-3 Acc (%)": 100.0
+}
